@@ -1,0 +1,6 @@
+botão de baixar documento do processo
+agendamento (criar regra para aparecer os horários)
+notificação após o download de contagem para assinatura (caixa de estou ciente)
+Na segunda etapa deverá ter um prazo de 72 horas
+Fazer logins diferentes para mostrar os três tipos de personas diferentes
+Obs no Guia procuração
